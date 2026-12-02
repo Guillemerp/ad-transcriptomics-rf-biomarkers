@@ -1,0 +1,5 @@
+model,threshold_rule,threshold,TN,FP,FN,TP,accuracy,sensitivity,specificity,F1
+A: clinical,"Default (.predict, >0.50)",0.5,17,117,3,136,0.56,0.978,0.127,0.694
+A: clinical,CV Youden (>= 0.567),0.567,84,50,30,109,0.707,0.784,0.627,0.732
+C: clinical + genes,"Default (.predict, >0.50)",0.5,86,48,32,107,0.707,0.77,0.642,0.728
+C: clinical + genes,CV Youden (>= 0.550),0.55,100,34,38,101,0.736,0.727,0.746,0.737

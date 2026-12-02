@@ -1,0 +1,383 @@
+sample_id,diagnosis,age,sex,ethnicity,apoe4_carrier,family_history_dementia,hypertension,type2_diabetes,education_years
+GSM1539409,MCI,57,female,Western European,1.0,1.0,1,0,7.0
+GSM1539410,MCI,59,female,Western European,0.0,0.0,1,0,11.0
+GSM1539411,MCI,63,female,Western European,0.0,1.0,0,0,11.0
+GSM1539412,MCI,65,female,Western European,0.0,0.0,1,0,13.0
+GSM1539413,MCI,66,female,Other Caucasian,0.0,1.0,0,0,11.0
+GSM1539414,MCI,68,female,Other Caucasian,0.0,1.0,1,0,16.0
+GSM1539415,MCI,68,female,Western European,0.0,0.0,0,0,9.0
+GSM1539416,MCI,68,female,Any_Other_White_Background,0.0,1.0,0,0,13.0
+GSM1539417,MCI,69,female,Western European,,1.0,1,0,8.0
+GSM1539418,MCI,69,female,Western European,1.0,0.0,1,0,15.0
+GSM1539419,MCI,70,female,Western European,,0.0,0,0,10.0
+GSM1539420,MCI,70,female,Other Caucasian,1.0,1.0,0,0,9.0
+GSM1539421,MCI,71,female,Western European,0.0,1.0,0,0,10.0
+GSM1539422,MCI,71,female,Western European,0.0,1.0,0,0,7.0
+GSM1539423,MCI,71,female,Other Caucasian,1.0,0.0,1,0,9.0
+GSM1539424,MCI,71,female,Caribbean,0.0,1.0,0,0,5.0
+GSM1539425,MCI,73,female,Western European,1.0,1.0,1,0,9.0
+GSM1539426,MCI,73,female,Irish,,1.0,1,0,10.0
+GSM1539427,MCI,73,female,Western European,0.0,1.0,1,0,13.0
+GSM1539428,MCI,73,female,Western European,1.0,1.0,1,1,9.0
+GSM1539429,MCI,74,female,Western European,,1.0,1,0,6.0
+GSM1539430,MCI,75,female,Western European,0.0,0.0,0,0,10.0
+GSM1539431,MCI,64,male,Western European,0.0,0.0,1,0,8.0
+GSM1539432,MCI,66,male,Other Caucasian,1.0,0.0,0,0,7.0
+GSM1539433,MCI,71,male,Western European,,0.0,1,0,17.0
+GSM1539434,MCI,71,male,Western European,0.0,0.0,0,0,10.0
+GSM1539435,MCI,71,male,Other Caucasian,1.0,0.0,0,1,21.0
+GSM1539436,MCI,75,male,Western European,0.0,0.0,0,0,9.0
+GSM1539437,MCI,75,male,Western European,0.0,1.0,0,0,7.0
+GSM1539438,MCI,75,male,British,0.0,,1,0,10.0
+GSM1539439,CTL,63,female,Western European,0.0,1.0,0,0,9.0
+GSM1539440,CTL,65,female,Indian,0.0,0.0,0,0,14.0
+GSM1539441,CTL,65,female,Western European,0.0,0.0,0,0,10.0
+GSM1539442,CTL,66,female,Western European,0.0,0.0,1,0,12.0
+GSM1539443,CTL,66,female,Western European,1.0,0.0,1,0,14.0
+GSM1539444,CTL,66,female,Western European,0.0,0.0,0,0,11.0
+GSM1539445,CTL,66,female,British_English,,1.0,0,0,
+GSM1539446,CTL,66,female,Western European,0.0,1.0,0,0,9.0
+GSM1539447,CTL,67,female,Western European,1.0,0.0,1,0,15.0
+GSM1539448,CTL,68,female,Western European,0.0,0.0,0,0,17.0
+GSM1539449,CTL,68,female,British English,0.0,0.0,0,0,11.0
+GSM1539450,CTL,68,female,Other Caucasian,0.0,0.0,0,0,8.0
+GSM1539451,CTL,69,female,Western European,1.0,0.0,1,0,12.0
+GSM1539452,CTL,69,female,British_English,0.0,0.0,0,0,18.0
+GSM1539453,CTL,69,female,Any_Other_White_Background,1.0,0.0,1,0,11.0
+GSM1539454,CTL,70,female,British_English,1.0,1.0,1,0,17.0
+GSM1539455,CTL,70,female,British_English,1.0,0.0,1,0,9.0
+GSM1539456,CTL,70,female,Western European,0.0,0.0,0,0,11.0
+GSM1539457,CTL,70,female,British_English,0.0,0.0,1,0,15.0
+GSM1539458,CTL,71,female,Western European,0.0,0.0,1,0,13.0
+GSM1539459,CTL,71,female,British_English,0.0,0.0,1,0,10.0
+GSM1539460,CTL,71,female,British_Welsh,0.0,1.0,0,0,18.0
+GSM1539461,CTL,71,female,Western European,1.0,0.0,0,0,12.0
+GSM1539462,CTL,71,female,Western European,1.0,0.0,0,0,12.0
+GSM1539463,CTL,71,female,Any_Other_White_Background,0.0,0.0,0,0,11.0
+GSM1539464,CTL,71,female,Any_Other_Asian_Background,0.0,,0,0,9.0
+GSM1539465,CTL,71,female,Other Caucasian,0.0,0.0,0,0,12.0
+GSM1539466,CTL,71,female,Western European,0.0,0.0,0,0,16.0
+GSM1539467,CTL,71,female,Western European,0.0,0.0,1,0,11.0
+GSM1539468,CTL,72,female,Western European,1.0,1.0,0,0,16.0
+GSM1539469,CTL,72,female,British_English,0.0,,0,0,9.0
+GSM1539470,CTL,72,female,British_English,0.0,0.0,0,0,12.0
+GSM1539471,CTL,72,female,British_English,0.0,0.0,1,0,14.0
+GSM1539472,CTL,73,female,British_English,0.0,0.0,0,0,13.0
+GSM1539473,CTL,73,female,Western European,0.0,1.0,0,0,11.0
+GSM1539474,CTL,73,female,Western European,,0.0,1,1,5.0
+GSM1539475,CTL,74,female,British_English,0.0,0.0,1,1,11.0
+GSM1539476,CTL,74,female,Other Caucasian,0.0,1.0,0,0,15.0
+GSM1539477,CTL,74,female,Western European,0.0,0.0,0,0,14.0
+GSM1539478,CTL,74,female,Irish,0.0,0.0,1,0,11.0
+GSM1539479,CTL,74,female,Western European,0.0,0.0,0,0,16.0
+GSM1539480,CTL,74,female,British_English,1.0,0.0,1,1,8.0
+GSM1539481,CTL,75,female,British_English,,0.0,0,0,13.0
+GSM1539482,CTL,75,female,Western European,1.0,0.0,1,0,17.0
+GSM1539483,CTL,75,female,British_English,1.0,0.0,0,0,17.0
+GSM1539484,CTL,67,male,Western European,1.0,0.0,0,0,19.0
+GSM1539485,CTL,68,male,Western European,0.0,0.0,0,0,7.0
+GSM1539486,CTL,68,male,British_English,0.0,0.0,1,0,10.0
+GSM1539487,CTL,68,male,British_English,0.0,1.0,1,0,12.0
+GSM1539488,CTL,69,male,British_English,,1.0,0,0,14.0
+GSM1539489,CTL,69,male,Other Caucasian,0.0,0.0,0,0,7.0
+GSM1539490,CTL,69,male,Western European,1.0,1.0,1,0,13.0
+GSM1539491,CTL,70,male,Western European,0.0,0.0,1,0,9.0
+GSM1539492,CTL,70,male,Western European,,0.0,1,0,11.0
+GSM1539493,CTL,70,male,British_English,1.0,0.0,0,0,
+GSM1539494,CTL,71,male,Western European,0.0,0.0,1,0,14.0
+GSM1539495,CTL,71,male,Western European,0.0,,1,0,5.0
+GSM1539496,CTL,71,male,British_English,0.0,1.0,1,0,13.0
+GSM1539497,CTL,72,male,British_English,0.0,0.0,0,0,
+GSM1539498,CTL,72,male,British_English,0.0,1.0,1,0,9.0
+GSM1539499,CTL,72,male,British_English,0.0,0.0,0,0,
+GSM1539500,CTL,73,male,Western European,1.0,,1,0,13.0
+GSM1539501,CTL,73,male,White_And_Asian,0.0,0.0,1,0,7.0
+GSM1539502,CTL,73,male,Other Caucasian,1.0,0.0,0,0,3.0
+GSM1539503,CTL,73,male,British_English,0.0,1.0,0,0,12.0
+GSM1539504,CTL,73,male,British_English,0.0,1.0,0,0,12.0
+GSM1539505,CTL,73,male,Western European,0.0,0.0,1,0,6.0
+GSM1539506,CTL,74,male,Any_Other_White_Background,0.0,0.0,1,0,18.0
+GSM1539507,CTL,74,male,Western European,0.0,0.0,1,0,15.0
+GSM1539508,CTL,74,male,Western European,0.0,0.0,1,0,6.0
+GSM1539509,CTL,75,male,British_English,1.0,0.0,0,0,15.0
+GSM1539510,CTL,75,male,British_English,0.0,1.0,1,1,
+GSM1539511,AD,59,female,Western European,1.0,0.0,1,0,15.0
+GSM1539512,AD,60,female,British_Scottish,1.0,0.0,1,0,15.0
+GSM1539513,AD,61,female,British_English,1.0,1.0,1,0,16.0
+GSM1539514,AD,63,female,Western European,0.0,1.0,1,0,5.0
+GSM1539515,AD,64,female,Western European,1.0,0.0,1,0,8.0
+GSM1539516,AD,66,female,Western European,0.0,1.0,0,0,5.0
+GSM1539517,AD,67,female,Western European,1.0,0.0,1,1,6.0
+GSM1539518,AD,67,female,Western European,0.0,1.0,0,1,17.0
+GSM1539519,AD,68,female,Western European,0.0,0.0,1,0,10.0
+GSM1539520,AD,68,female,Western European,0.0,0.0,0,0,9.0
+GSM1539521,AD,69,female,Western European,1.0,0.0,0,0,9.0
+GSM1539522,AD,69,female,Western European,1.0,0.0,1,0,7.0
+GSM1539523,AD,70,female,Western European,1.0,0.0,1,1,8.0
+GSM1539524,AD,70,female,Western European,1.0,,1,1,11.0
+GSM1539525,AD,71,female,Western European,1.0,0.0,0,0,8.0
+GSM1539526,AD,71,female,Western European,1.0,1.0,0,0,8.0
+GSM1539527,AD,73,female,Other Caucasian,1.0,,1,1,9.0
+GSM1539528,AD,73,female,Other Caucasian,0.0,0.0,1,0,10.0
+GSM1539529,AD,74,female,British_Scottish,0.0,,0,0,9.0
+GSM1539530,AD,74,female,Western European,0.0,1.0,1,0,8.0
+GSM1539531,AD,75,female,Other Caucasian,1.0,,0,1,8.0
+GSM1539532,AD,75,female,Western European,1.0,0.0,0,0,11.0
+GSM1539533,AD,75,female,British_English,0.0,1.0,1,0,8.0
+GSM1539534,AD,62,male,British_English,1.0,0.0,0,0,9.0
+GSM1539535,AD,66,male,British_English,1.0,1.0,1,0,7.0
+GSM1539536,AD,69,male,Western European,1.0,1.0,0,0,9.0
+GSM1539537,AD,70,male,Western European,1.0,0.0,0,0,11.0
+GSM1539538,AD,70,male,Western European,0.0,1.0,1,0,3.0
+GSM1539539,AD,71,male,Western European,0.0,,1,0,10.0
+GSM1539540,AD,71,male,Western European,1.0,1.0,1,0,12.0
+GSM1539541,AD,72,male,British_English,,1.0,0,0,10.0
+GSM1539542,AD,72,male,Irish,1.0,1.0,1,0,7.0
+GSM1539543,AD,72,male,Western European,0.0,0.0,1,0,13.0
+GSM1539544,AD,73,male,Western European,0.0,0.0,0,0,13.0
+GSM1539545,AD,73,male,Western European,0.0,1.0,0,0,6.0
+GSM1539546,AD,73,male,British_English,1.0,0.0,0,0,11.0
+GSM1539547,AD,74,male,British_English,1.0,0.0,0,0,10.0
+GSM1539548,AD,74,male,Western European,0.0,0.0,0,0,
+GSM1539549,AD,74,male,British_English,0.0,1.0,0,0,11.0
+GSM1539550,AD,75,male,British_English,0.0,0.0,0,0,
+GSM1539551,MCI,85,female,British_Other_Background,1.0,0.0,0,0,11.0
+GSM1539552,CTL,81,female,British_English,0.0,0.0,1,0,6.0
+GSM1539553,CTL,77,female,Western European,0.0,0.0,0,1,13.0
+GSM1539554,AD,82,male,British_English,0.0,0.0,1,1,18.0
+GSM1539555,CTL,83,male,Western European,0.0,,1,0,9.0
+GSM1539556,MCI,88,female,British,0.0,0.0,1,0,7.0
+GSM1539557,MCI,84,male,Western European,0.0,0.0,0,0,5.0
+GSM1539558,MCI,84,male,Western European,,0.0,1,0,7.0
+GSM1539559,MCI,78,male,Western European,0.0,0.0,1,0,14.0
+GSM1539560,AD,80,male,Western European,0.0,0.0,1,0,10.0
+GSM1539561,MCI,78,female,Irish,1.0,1.0,1,0,
+GSM1539562,AD,78,female,Other Caucasian,1.0,1.0,1,0,9.0
+GSM1539563,AD,77,male,Other Caucasian,1.0,0.0,0,0,8.0
+GSM1539564,MCI,80,female,Any_Other_Ethnic_Background,1.0,,0,1,13.0
+GSM1539565,MCI,79,male,British,1.0,0.0,0,0,9.0
+GSM1539566,MCI,82,female,Western European,0.0,,0,0,12.0
+GSM1539567,MCI,89,female,Western European,1.0,0.0,1,0,10.0
+GSM1539568,MCI,79,male,Asian,1.0,0.0,1,0,5.0
+GSM1539569,CTL,78,female,Western European,0.0,,0,0,8.0
+GSM1539570,AD,77,female,Western European,1.0,1.0,0,0,14.0
+GSM1539571,AD,85,female,Western European,1.0,,1,0,11.0
+GSM1539572,MCI,77,female,British,,1.0,0,0,11.0
+GSM1539573,CTL,89,female,British_English,0.0,0.0,1,0,11.0
+GSM1539574,MCI,79,male,Western European,0.0,1.0,1,0,5.0
+GSM1539575,AD,88,female,Western European,0.0,1.0,0,1,
+GSM1539576,AD,84,male,British_English,0.0,1.0,1,0,11.0
+GSM1539577,AD,79,female,Any_Other_White_Background,0.0,0.0,0,0,12.0
+GSM1539578,CTL,81,male,Western European,,0.0,0,0,15.0
+GSM1539579,AD,81,female,Western European,0.0,1.0,1,1,11.0
+GSM1539580,CTL,81,female,Western European,0.0,1.0,1,0,14.0
+GSM1539581,AD,82,male,Western European,1.0,0.0,1,0,8.0
+GSM1539582,AD,84,female,Western European,1.0,1.0,0,0,15.0
+GSM1539583,AD,80,male,Western European,1.0,0.0,1,0,6.0
+GSM1539584,MCI,76,female,Western European,1.0,,1,0,12.0
+GSM1539585,CTL,79,female,Western European,0.0,0.0,1,0,11.0
+GSM1539586,AD,78,female,Western European,1.0,0.0,1,0,14.0
+GSM1539587,AD,78,male,British_English,1.0,1.0,0,0,9.0
+GSM1539588,CTL,84,female,British_English,,0.0,0,1,14.0
+GSM1539589,AD,82,female,British_Other_Background,1.0,1.0,1,0,7.0
+GSM1539590,MCI,80,male,Western European,1.0,0.0,1,0,
+GSM1539591,MCI,85,male,British_English,,,1,0,14.0
+GSM1539592,MCI,86,female,Western European,0.0,0.0,0,0,16.0
+GSM1539593,AD,95,female,Western European,,0.0,1,0,9.0
+GSM1539594,MCI,78,female,British_English,0.0,0.0,0,0,14.0
+GSM1539595,CTL,80,male,British_English,0.0,0.0,1,1,14.0
+GSM1539596,CTL,80,female,Western European,0.0,0.0,1,0,16.0
+GSM1539597,CTL,78,male,Other Caucasian,0.0,,0,0,14.0
+GSM1539598,MCI,77,female,Western European,0.0,0.0,0,0,11.0
+GSM1539599,AD,85,female,Western European,1.0,0.0,1,0,14.0
+GSM1539600,CTL,76,male,Western European,1.0,0.0,0,0,2.0
+GSM1539601,CTL,83,male,Western European,0.0,0.0,1,0,11.0
+GSM1539602,MCI,86,female,British_English,,0.0,1,0,8.0
+GSM1539603,CTL,81,male,British_English,0.0,0.0,0,0,
+GSM1539604,AD,82,female,Any_Other_White_Background,0.0,0.0,0,0,9.0
+GSM1539605,CTL,82,female,Western European,0.0,0.0,0,0,14.0
+GSM1539606,AD,79,female,Western European,1.0,1.0,1,0,10.0
+GSM1539607,CTL,76,female,British_English,1.0,0.0,1,0,16.0
+GSM1539608,MCI,83,male,British_English,1.0,0.0,0,0,14.0
+GSM1539609,MCI,79,male,Western European,0.0,,0,0,11.0
+GSM1539610,MCI,76,male,Western European,0.0,0.0,1,0,13.0
+GSM1539611,MCI,81,female,British_English,0.0,,0,0,11.0
+GSM1539612,MCI,79,female,Western European,1.0,0.0,0,0,9.0
+GSM1539613,AD,88,female,British_English,1.0,1.0,0,0,12.0
+GSM1539614,MCI,77,female,Other Caucasian,1.0,0.0,1,0,16.0
+GSM1539615,CTL,86,male,British_English,1.0,0.0,1,0,15.0
+GSM1539616,AD,77,male,British_English,0.0,0.0,1,0,7.0
+GSM1539617,CTL,81,male,Western European,0.0,0.0,1,0,15.0
+GSM1539618,MCI,80,male,British_English,0.0,1.0,0,0,8.0
+GSM1539619,AD,82,male,Western European,1.0,0.0,0,0,0.0
+GSM1539620,MCI,93,male,British,0.0,1.0,0,0,7.0
+GSM1539621,CTL,79,female,Western European,0.0,1.0,1,0,12.0
+GSM1539622,MCI,78,male,British_English,1.0,0.0,0,0,6.0
+GSM1539623,AD,78,male,Western European,1.0,0.0,1,0,10.0
+GSM1539624,AD,85,female,Western European,1.0,1.0,0,1,14.0
+GSM1539625,MCI,91,female,British,1.0,0.0,1,0,10.0
+GSM1539626,AD,87,female,Other Caucasian,1.0,0.0,0,0,11.0
+GSM1539627,AD,78,male,Other Caucasian,0.0,0.0,0,1,9.0
+GSM1539628,MCI,78,female,Caribbean,0.0,0.0,1,0,2.0
+GSM1539629,AD,83,female,Western European,1.0,0.0,0,0,11.0
+GSM1539630,AD,78,female,Western European,,0.0,1,0,7.0
+GSM1539631,MCI,81,male,White_And_Asian,1.0,0.0,0,0,12.0
+GSM1539632,AD,79,female,British_Welsh,0.0,1.0,1,0,3.0
+GSM1539633,MCI,75,male,British_English,0.0,0.0,1,0,11.0
+GSM1539634,AD,80,female,Western European,0.0,0.0,1,1,12.0
+GSM1539635,MCI,77,male,Western European,0.0,0.0,1,0,16.0
+GSM1539636,MCI,76,female,Western European,,0.0,0,0,11.0
+GSM1539637,AD,81,female,Western European,1.0,,0,0,5.0
+GSM1539638,MCI,89,male,British_English,0.0,0.0,0,0,11.0
+GSM1539639,MCI,79,male,Western European,,0.0,0,0,
+GSM1539640,MCI,81,female,Western European,0.0,0.0,0,0,4.0
+GSM1539641,AD,88,male,British_English,0.0,0.0,0,0,11.0
+GSM1539642,MCI,84,female,Western European,0.0,0.0,1,0,13.0
+GSM1539643,AD,80,female,Indian,1.0,0.0,0,0,11.0
+GSM1539644,AD,88,female,Irish,1.0,1.0,1,0,14.0
+GSM1539645,MCI,76,male,Western European,1.0,1.0,0,0,14.0
+GSM1539646,AD,76,female,Western European,1.0,0.0,1,1,12.0
+GSM1539647,AD,66,male,Western European,1.0,0.0,1,0,4.0
+GSM1539648,AD,78,female,Western European,1.0,0.0,0,1,7.0
+GSM1539649,CTL,82,female,Irish,0.0,0.0,1,1,12.0
+GSM1539650,AD,83,male,Western European,1.0,0.0,1,0,5.0
+GSM1539651,CTL,66,female,Western European,,0.0,0,0,7.0
+GSM1539652,CTL,82,male,British_English,0.0,1.0,1,0,6.0
+GSM1539653,CTL,75,male,British_English,0.0,0.0,1,0,9.0
+GSM1539654,MCI,79,male,Caribbean,1.0,0.0,0,0,11.0
+GSM1539655,CTL,79,male,Western European,1.0,0.0,1,0,16.0
+GSM1539656,AD,82,male,Western European,1.0,0.0,1,0,10.0
+GSM1539657,MCI,85,male,British English,0.0,1.0,1,0,9.0
+GSM1539658,MCI,78,female,Any_Other_White_Background,0.0,0.0,0,0,7.0
+GSM1539659,MCI,79,female,Any_Other_White_Background,0.0,0.0,1,0,15.0
+GSM1539661,AD,80,female,Western European,0.0,0.0,1,0,11.0
+GSM1539662,AD,78,female,British_English,0.0,1.0,1,0,12.0
+GSM1539663,AD,78,male,British_English,1.0,0.0,0,0,6.0
+GSM1539664,CTL,78,male,Western European,0.0,0.0,1,0,7.0
+GSM1539665,AD,86,male,British English,1.0,0.0,1,0,11.0
+GSM1539666,AD,84,female,Western European,0.0,0.0,1,0,10.0
+GSM1539668,CTL,87,female,British_English,0.0,1.0,0,0,16.0
+GSM1539669,MCI,82,male,Western European,0.0,0.0,0,0,8.0
+GSM1539670,CTL,76,female,Western European,1.0,0.0,0,0,11.0
+GSM1539671,CTL,76,female,Western European,0.0,1.0,0,1,10.0
+GSM1539672,MCI,88,male,British English,1.0,1.0,1,0,14.0
+GSM1539673,AD,85,male,British_English,1.0,0.0,0,0,7.0
+GSM1539674,AD,76,male,British_English,0.0,1.0,1,0,12.0
+GSM1539675,AD,78,female,Western European,1.0,0.0,1,0,10.0
+GSM1539676,AD,86,female,Western European,1.0,1.0,1,0,12.0
+GSM1539677,CTL,79,female,Western European,0.0,0.0,0,0,16.0
+GSM1539678,AD,76,female,Western European,0.0,0.0,1,1,
+GSM1539680,MCI,88,male,Irish,0.0,0.0,1,0,17.0
+GSM1539681,MCI,72,female,Other Caucasian,0.0,1.0,1,0,12.0
+GSM1539682,MCI,68,male,Other Caucasian,1.0,1.0,0,0,4.0
+GSM1539683,MCI,73,male,Western European,1.0,0.0,1,0,12.0
+GSM1539684,MCI,80,female,British_English,,0.0,0,1,10.0
+GSM1539685,CTL,79,female,Western European,0.0,1.0,0,0,9.0
+GSM1539686,CTL,87,male,Western European,0.0,1.0,0,0,11.0
+GSM1539687,AD,79,female,Western European,,0.0,0,0,7.0
+GSM1539689,AD,82,male,Western European,0.0,0.0,1,0,11.0
+GSM1539690,MCI,80,male,Western European,0.0,0.0,1,0,12.0
+GSM1539691,AD,81,female,British_English,1.0,,0,1,13.0
+GSM1539692,AD,83,female,Western European,1.0,0.0,0,0,
+GSM1539693,AD,77,female,Western European,1.0,0.0,0,0,12.0
+GSM1539694,CTL,82,female,Western European,0.0,0.0,1,0,7.0
+GSM1539696,CTL,84,female,Western European,0.0,0.0,0,0,11.0
+GSM1539697,AD,85,female,Other Caucasian,1.0,0.0,1,1,3.0
+GSM1539698,AD,90,female,Irish,0.0,0.0,1,0,12.0
+GSM1539699,CTL,79,male,British_English,1.0,0.0,1,0,12.0
+GSM1539700,MCI,78,female,Western European,0.0,1.0,0,1,12.0
+GSM1539701,AD,84,male,Western European,1.0,0.0,1,0,9.0
+GSM1539702,CTL,77,female,Western European,,0.0,0,0,13.0
+GSM1539703,AD,76,female,Western European,0.0,1.0,1,0,2.0
+GSM1539704,CTL,79,male,Western European,0.0,,1,1,13.0
+GSM1539705,AD,81,female,Western European,0.0,0.0,0,0,16.0
+GSM1539706,CTL,91,male,British,0.0,1.0,0,0,13.0
+GSM1539707,CTL,80,female,Western European,0.0,1.0,1,0,10.0
+GSM1539708,MCI,76,male,Western European,1.0,0.0,1,1,15.0
+GSM1539709,CTL,81,male,British,1.0,,1,0,13.0
+GSM1539710,CTL,87,female,British_English,0.0,0.0,0,0,13.0
+GSM1539711,CTL,82,female,Western European,0.0,1.0,0,0,19.0
+GSM1539712,CTL,77,female,Western European,0.0,1.0,1,0,13.0
+GSM1539713,AD,84,female,Western European,0.0,0.0,0,0,7.0
+GSM1539714,CTL,81,female,British_English,1.0,0.0,0,0,9.0
+GSM1539715,CTL,77,female,Western European,0.0,0.0,0,1,15.0
+GSM1539716,CTL,78,female,British_English,0.0,0.0,1,0,6.0
+GSM1539717,AD,86,male,Western European,1.0,0.0,1,0,8.0
+GSM1539718,AD,85,female,Western European,1.0,0.0,0,1,7.0
+GSM1539719,AD,76,male,Western European,1.0,0.0,0,0,13.0
+GSM1539720,AD,86,female,Western European,1.0,0.0,1,0,9.0
+GSM1539721,AD,86,female,Western European,,1.0,0,0,10.0
+GSM1539722,AD,79,male,Any_Other_White_Background,0.0,0.0,0,0,3.0
+GSM1539723,AD,83,male,Western European,0.0,0.0,1,1,8.0
+GSM1539724,MCI,85,male,Western European,0.0,0.0,0,0,10.0
+GSM1539725,MCI,80,female,Any_Other_White_Background,1.0,0.0,0,0,10.0
+GSM1539726,MCI,76,female,Other Caucasian,0.0,0.0,1,0,11.0
+GSM1539727,AD,88,male,Western European,0.0,0.0,0,0,12.0
+GSM1539728,AD,82,male,British,1.0,0.0,0,0,10.0
+GSM1539729,AD,90,female,Other Caucasian,1.0,0.0,0,0,14.0
+GSM1539730,MCI,82,male,Western European,0.0,0.0,1,0,9.0
+GSM1539731,CTL,77,male,Western European,0.0,,1,0,11.0
+GSM1539732,AD,76,female,Other Caucasian,0.0,0.0,1,0,8.0
+GSM1539733,AD,83,female,British_English,,0.0,0,0,15.0
+GSM1539734,MCI,88,female,British_English,0.0,0.0,1,0,15.0
+GSM1539735,MCI,80,male,Any_Other_Black_Background,0.0,1.0,0,0,6.0
+GSM1539736,AD,79,female,Western European,0.0,0.0,0,0,5.0
+GSM1539737,AD,77,female,Other Caucasian,0.0,0.0,1,0,13.0
+GSM1539738,CTL,77,female,British_English,1.0,,0,0,15.0
+GSM1539739,AD,80,female,Western European,0.0,1.0,1,0,11.0
+GSM1539740,CTL,78,male,Western European,1.0,0.0,1,0,6.0
+GSM1539741,MCI,82,male,Western European,1.0,,1,0,9.0
+GSM1539742,AD,81,female,Western European,1.0,0.0,0,0,7.0
+GSM1539743,AD,83,female,Western European,0.0,0.0,1,0,9.0
+GSM1539744,MCI,100,female,British English,0.0,1.0,0,0,10.0
+GSM1539745,CTL,77,male,Western European,0.0,1.0,0,0,6.0
+GSM1539746,AD,76,male,Western European,0.0,,0,0,7.0
+GSM1539747,AD,77,male,Western European,0.0,1.0,1,1,8.0
+GSM1539748,AD,79,female,Western European,0.0,0.0,0,0,2.0
+GSM1539749,AD,81,male,Western European,1.0,0.0,1,0,15.0
+GSM1539751,AD,80,male,Western European,1.0,0.0,1,0,15.0
+GSM1539752,AD,85,female,Western European,0.0,0.0,0,0,7.0
+GSM1539753,MCI,79,female,British_English,1.0,0.0,0,0,9.0
+GSM1539754,CTL,78,female,Western European,,1.0,0,0,
+GSM1539755,MCI,83,female,Western European,1.0,1.0,0,0,8.0
+GSM1539756,MCI,85,female,Caribbean,0.0,0.0,1,0,12.0
+GSM1539757,CTL,84,male,Western European,0.0,0.0,1,0,8.0
+GSM1539758,CTL,83,female,Western European,0.0,0.0,0,1,15.0
+GSM1539759,CTL,83,female,Western European,0.0,1.0,0,0,14.0
+GSM1539760,MCI,84,female,British English,0.0,1.0,1,0,10.0
+GSM1539761,MCI,87,female,British English,0.0,0.0,1,0,17.0
+GSM1539762,CTL,82,male,British_English,0.0,0.0,1,0,14.0
+GSM1539763,AD,81,female,Western European,1.0,0.0,0,0,8.0
+GSM1539764,CTL,77,male,Western European,0.0,0.0,1,0,11.0
+GSM1539765,AD,76,female,Other Caucasian,1.0,0.0,1,1,
+GSM1539766,AD,80,female,Any_Other_White_Background,0.0,1.0,1,0,7.0
+GSM1539767,AD,85,female,British_English,0.0,0.0,1,0,6.0
+GSM1539768,AD,82,female,Western European,1.0,0.0,1,0,12.0
+GSM1539769,AD,78,female,Western European,0.0,0.0,1,0,12.0
+GSM1539770,CTL,86,female,British_English,0.0,0.0,1,0,9.0
+GSM1539771,MCI,93,male,British,1.0,0.0,1,0,17.0
+GSM1539772,MCI,77,female,Western European,0.0,0.0,1,0,9.0
+GSM1539773,AD,81,female,Western European,0.0,0.0,1,0,13.0
+GSM1539774,MCI,81,female,Western European,0.0,0.0,0,0,12.0
+GSM1539775,CTL,85,female,Western European,0.0,0.0,0,0,9.0
+GSM1539776,MCI,77,female,British,0.0,0.0,0,1,10.0
+GSM1539777,AD,79,male,Western European,1.0,1.0,0,0,1.0
+GSM1539778,AD,78,female,Western European,1.0,1.0,0,0,13.0
+GSM1539779,CTL,77,male,Western European,0.0,0.0,1,0,12.0
+GSM1539780,AD,80,male,Western European,0.0,1.0,0,0,13.0
+GSM1539781,CTL,81,female,Western European,0.0,0.0,0,0,9.0
+GSM1539782,MCI,93,female,British,0.0,0.0,1,0,
+GSM1539783,AD,77,female,Western European,1.0,0.0,0,0,5.0
+GSM1539784,MCI,80,female,Western European,0.0,0.0,0,0,8.0
+GSM1539785,AD,83,male,Western European,1.0,0.0,0,0,12.0
+GSM1539786,MCI,78,male,Western European,0.0,1.0,1,0,12.0
+GSM1539787,AD,79,male,Western European,1.0,1.0,1,1,14.0
+GSM1539788,AD,73,male,British_English,1.0,1.0,1,0,13.0
+GSM1539789,MCI,83,female,unkown but she's white and speaks english with a slight south african accent,0.0,1.0,0,0,11.0
+GSM1539790,MCI,80,female,Western European,0.0,0.0,1,0,2.0
+GSM1539791,MCI,86,male,British,1.0,1.0,0,0,16.0
+GSM1539792,MCI,83,female,Western European,1.0,0.0,0,0,11.0
+GSM1539793,MCI,83,female,Western European,0.0,0.0,0,0,22.0
+GSM1539794,AD,82,male,Western European,1.0,0.0,0,1,16.0
+GSM1539795,CTL,88,male,Western European,0.0,0.0,0,0,14.0
+GSM1539796,CTL,86,female,British_English,0.0,0.0,0,0,12.0

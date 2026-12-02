@@ -1,0 +1,8 @@
+variable,source,AD,CTL,test,p_value,shapiro_p (AD / CTL)
+age,Real,median 76 (IQR 9),median 73 (IQR 9),Mann-Whitney,2.4e-04,0.012 / 0.043
+sex_female,Real,68.3%,59.6%,chi-square,0.202,n.a. (0/1 binary)
+apoe4_carrier,Simulated,60.9%,23.4%,chi-square,4.9e-08,n.a. (0/1 binary)
+family_history_dementia,Simulated,38.5%,18.6%,chi-square,0.002,n.a. (0/1 binary)
+hypertension,Simulated,46.2%,51.0%,chi-square,0.541,n.a. (0/1 binary)
+type2_diabetes,Simulated,13.8%,7.7%,chi-square,0.194,n.a. (0/1 binary)
+education_years,Simulated,median 9 (IQR 5),median 11 (IQR 5),Mann-Whitney,2.8e-05,0.078 / 0.301

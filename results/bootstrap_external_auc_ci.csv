@@ -1,0 +1,7 @@
+comparison,estimate,ci_95_low,ci_95_high,p_two_sided
+A: clinical,0.785,0.732,0.834,
+B: genes,0.761,0.702,0.814,
+C: clinical + genes,0.802,0.747,0.852,
+Delta (C - A),0.017,-0.044,0.079,0.621
+Delta (C - B),0.042,0.014,0.073,0.003
+Delta (A - B),0.025,-0.049,0.096,0.482

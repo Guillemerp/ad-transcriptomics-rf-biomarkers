@@ -1,0 +1,4 @@
+configuration,best_params,cv_auc_mean,cv_auc_sd,external_auc,team_algorithm
+A: clinical,{'max_depth': 1},0.791,0.049,0.785,Random Forest
+B: genes,"{'max_depth': None, 'k': 20}",0.882,0.035,0.761,Random Forest
+C: clinical + genes,"{'k': 10, 'max_depth': None}",0.903,0.028,0.802,Random Forest

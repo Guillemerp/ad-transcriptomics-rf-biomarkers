@@ -1,0 +1,4 @@
+configuration,AUC,accuracy,sensitivity,specificity,precision,F1
+A: clinical,0.785,0.56,0.978,0.127,0.538,0.694
+B: genes,0.761,0.689,0.755,0.619,0.673,0.712
+C: clinical + genes,0.802,0.707,0.77,0.642,0.69,0.728
